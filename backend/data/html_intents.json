@@ -1,0 +1,439 @@
+{
+    "intents": [
+        {
+            "tag": "html_intro",
+            "patterns": [
+                "What is HTML?",
+                "Tell me about HTML",
+                "Introduction to HTML",
+                "Define HTML",
+                "What does HTML stand for?",
+                "What is HTML? in detail",
+                "What is HTML? with example",
+                "detailed What is HTML?"
+            ],
+            "responses": [
+                "HTML stands for HyperText Markup Language. It is the standard markup language for creating web pages.",
+                "HTML is the code that is used to structure a web page and its content."
+            ]
+        },
+        {
+            "tag": "html_structure",
+            "patterns": [
+                "What is the basic structure of HTML?",
+                "HTML boilerplate",
+                "How do I start an HTML file?",
+                "Basic HTML template",
+                "What is the basic structure of HTML? in detail",
+                "What is the basic structure of HTML? with example",
+                "detailed What is the basic structure of HTML?"
+            ],
+            "responses": [
+                "A basic HTML document has this structure:\n<!DOCTYPE html>\n<html>\n<head>\n<title>Page Title</title>\n</head>\n<body>\n<h1>Heading</h1>\n<p>Paragraph.</p>\n</body>\n</html>"
+            ]
+        },
+        {
+            "tag": "html_tags",
+            "patterns": [
+                "What are HTML tags?",
+                "Explain tags in HTML",
+                "How do tags work?",
+                "Explain tags in HTML in detail",
+                "Explain tags in HTML with example",
+                "detailed Explain tags in HTML"
+            ],
+            "responses": [
+                "HTML tags are keywords (tag names) surrounded by angle brackets like <html>. They usually come in pairs like <p> and </p>."
+            ]
+        },
+        {
+            "tag": "html_element",
+            "patterns": [
+                "What is an HTML element?",
+                "Difference between tag and element",
+                "What is an HTML element? in detail",
+                "What is an HTML element? with example",
+                "detailed What is an HTML element?"
+            ],
+            "responses": [
+                "An HTML element is defined by a start tag, some content, and an end tag. Example: <h1>My Heading</h1> is an element."
+            ]
+        },
+        {
+            "tag": "html_attributes",
+            "patterns": [
+                "What are HTML attributes?",
+                "Explain attributes",
+                "How to use attributes in HTML?",
+                "Explain attributes in detail",
+                "Explain attributes with example",
+                "detailed Explain attributes"
+            ],
+            "responses": [
+                "Attributes provide additional information about HTML elements. They are always specified in the start tag. Example: <a href='url'>Link</a>."
+            ]
+        },
+        {
+            "tag": "html_headings",
+            "patterns": [
+                "How to create headings in HTML?",
+                "What are h1 tags?",
+                "HTML headers",
+                "Explain h1 to h6",
+                "write a h1 tag",
+                "h1 tag example",
+                "show me h1 example",
+                "h1 example",
+                "give me a h1 example"
+            ],
+            "responses": [
+                "HTML headings are defined with the <h1> to <h6> tags. <h1> is the most important heading, and <h6> is the least important.\n\nExample:\n<h1>This is a Main Heading</h1>\n<h2>This is a Subheading</h2>\n<h3>This is a smaller heading</h3>"
+            ]
+        },
+        {
+            "tag": "html_paragraphs",
+            "patterns": [
+                "How to create a paragraph?",
+                "What is the p tag?",
+                "HTML paragraph tag",
+                "What is the p tag? in detail",
+                "What is the p tag? with example",
+                "detailed What is the p tag?"
+            ],
+            "responses": [
+                "HTML paragraphs are defined with the <p> tag. Example: <p>This is a paragraph.</p>"
+            ]
+        },
+        {
+            "tag": "html_styles",
+            "patterns": [
+                "How to add styles in HTML?",
+                "Style attribute",
+                "Inline CSS in HTML"
+            ],
+            "responses": [
+                "You can set the style of an HTML element using the style attribute. Example: <p style='color:red;'>Red text</p>"
+            ]
+        },
+        {
+            "tag": "html_formatting",
+            "patterns": [
+                "How to bold text in HTML?",
+                "How to italicize text?",
+                "HTML text formatting",
+                "Strong and em tags"
+            ],
+            "responses": [
+                "HTML formatting elements include <b> and <strong> for bold text, <i> and <em> for italic text, <mark> for marked text, etc."
+            ]
+        },
+        {
+            "tag": "html_comments",
+            "patterns": [
+                "How to add comments in HTML?",
+                "HTML comment syntax",
+                "Comment out code in HTML"
+            ],
+            "responses": [
+                "You can add comments to your HTML source by using the following syntax: <!-- Write your comments here -->"
+            ]
+        },
+        {
+            "tag": "html_colors",
+            "patterns": [
+                "HTML colors",
+                "How to set background color?",
+                "Color codes in HTML"
+            ],
+            "responses": [
+                "HTML colors are specified with predefined color names, or with RGB, HEX, HSL, RGBA, or HSLA values."
+            ]
+        },
+        {
+            "tag": "html_links",
+            "patterns": [
+                "How to create a link?",
+                "Anchor tag",
+                "What is the a tag?",
+                "Hyperlinks in HTML",
+                "What is the a tag? in detail",
+                "What is the a tag? with example",
+                "detailed What is the a tag?"
+            ],
+            "responses": [
+                "HTML links are defined with the <a> tag. The destination address is specified in the href attribute. Example: <a href='https://www.google.com'>Link</a>"
+            ]
+        },
+        {
+            "tag": "html_images",
+            "patterns": [
+                "How to insert an image?",
+                "Img tag",
+                "Display picture in HTML",
+                "Image src attribute"
+            ],
+            "responses": [
+                "HTML images are defined with the <img> tag. The source file (src), alternative text (alt), width, and height are provided as attributes. Example: <img src='pic.jpg' alt='Picture'>"
+            ]
+        },
+        {
+            "tag": "html_tables",
+            "patterns": [
+                "How to create a table?",
+                "Table tag",
+                "Rows and columns in HTML table",
+                "tr and td tags"
+            ],
+            "responses": [
+                "An HTML table is defined with the <table> tag. Here's a detailed breakdown:\n\n\u2022 <table> - Defines the table\n\u2022 <tr> - Table row\n\u2022 <th> - Table header cell (bold, centered)\n\u2022 <td> - Table data cell\n\u2022 <thead> - Groups header content\n\u2022 <tbody> - Groups body content\n\u2022 <tfoot> - Groups footer content\n\nExample:\n<table border='1'>\n  <thead>\n    <tr>\n      <th>Name</th>\n      <th>Age</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>John</td>\n      <td>25</td>\n    </tr>\n  </tbody>\n</table>"
+            ]
+        },
+        {
+            "tag": "html_lists",
+            "patterns": [
+                "How to create a list?",
+                "Unordered list",
+                "Ordered list",
+                "ul and ol tags"
+            ],
+            "responses": [
+                "HTML lists are defined with the <ul> (unordered/bulleted) or <ol> (ordered/numbered) tags, followed by <li> tags for each list item."
+            ]
+        },
+        {
+            "tag": "html_block_inline",
+            "patterns": [
+                "Block vs inline elements",
+                "What is a block element?",
+                "What is an inline element?",
+                "What is a block element? in detail",
+                "What is a block element? with example",
+                "detailed What is a block element?",
+                "What is an inline element? in detail",
+                "What is an inline element? with example",
+                "detailed What is an inline element?"
+            ],
+            "responses": [
+                "Block-level elements always start on a new line (e.g., <div>, <h1>, <p>). Inline elements do not start on a new line (e.g., <span>, <a>, <img>)."
+            ]
+        },
+        {
+            "tag": "html_div",
+            "patterns": [
+                "What is a div?",
+                "Explain div tag",
+                "Usage of div element",
+                "What is a div? in detail",
+                "What is a div? with example",
+                "detailed What is a div?",
+                "Explain div tag in detail",
+                "Explain div tag with example",
+                "detailed Explain div tag"
+            ],
+            "responses": [
+                "The <div> tag defines a division or a section in an HTML document. It is often used as a container for other HTML elements to style them with CSS."
+            ]
+        },
+        {
+            "tag": "html_span",
+            "patterns": [
+                "What is a span?",
+                "Explain span tag",
+                "Usage of span element",
+                "What is a span? in detail",
+                "What is a span? with example",
+                "detailed What is a span?",
+                "Explain span tag in detail",
+                "Explain span tag with example",
+                "detailed Explain span tag"
+            ],
+            "responses": [
+                "The <span> tag is an inline container used to mark up a part of a text, or a part of a document."
+            ]
+        },
+        {
+            "tag": "html_classes",
+            "patterns": [
+                "What is a class in HTML?",
+                "Class attribute",
+                "How to use classes?",
+                "What is a class in HTML? in detail",
+                "What is a class in HTML? with example",
+                "detailed What is a class in HTML?"
+            ],
+            "responses": [
+                "The class attribute specifies one or more class names for an element. Classes are used by CSS and JavaScript to select and access specific elements."
+            ]
+        },
+        {
+            "tag": "html_id",
+            "patterns": [
+                "What is an id in HTML?",
+                "Id attribute",
+                "Difference between class and id",
+                "What is an id in HTML? in detail",
+                "What is an id in HTML? with example",
+                "detailed What is an id in HTML?"
+            ],
+            "responses": [
+                "The id attribute specifies a unique id for an HTML element. The value of the id attribute must be unique within the HTML document."
+            ]
+        },
+        {
+            "tag": "html_iframes",
+            "patterns": [
+                "What is an iframe?",
+                "How to embed a website?",
+                "Iframe tag",
+                "What is an iframe? in detail",
+                "What is an iframe? with example",
+                "detailed What is an iframe?"
+            ],
+            "responses": [
+                "An HTML iframe is used to display a web page within a web page. Syntax: <iframe src='url'></iframe>"
+            ]
+        },
+        {
+            "tag": "html_javascript",
+            "patterns": [
+                "How to add JavaScript to HTML?",
+                "Script tag",
+                "Where to put script tag?"
+            ],
+            "responses": [
+                "The <script> tag is used to define a client-side script (JavaScript). It can be placed in the <head> or the <body> section."
+            ]
+        },
+        {
+            "tag": "html_filepaths",
+            "patterns": [
+                "HTML file paths",
+                "Relative vs absolute paths",
+                "How to link to a file in another folder?"
+            ],
+            "responses": [
+                "A file path describes the location of a file in a web site's folder structure. Absolute paths point to a full URL. Relative paths point to a file relative to the current page."
+            ]
+        },
+        {
+            "tag": "html_head",
+            "patterns": [
+                "What is the head tag?",
+                "What goes in the head section?",
+                "HTML head element",
+                "What is the head tag? in detail",
+                "What is the head tag? with example",
+                "detailed What is the head tag?"
+            ],
+            "responses": [
+                "The <head> element is a container for metadata (data about data) and is placed between the <html> tag and the <body> tag."
+            ]
+        },
+        {
+            "tag": "html_layout",
+            "patterns": [
+                "HTML layout elements",
+                "Semantic elements for layout",
+                "Header, nav, section, footer"
+            ],
+            "responses": [
+                "HTML offers several semantic elements that define the different parts of a web page: <header>, <nav>, <section>, <article>, <aside>, <footer>, etc."
+            ]
+        },
+        {
+            "tag": "html_responsive",
+            "patterns": [
+                "What is responsive HTML?",
+                "How to make HTML responsive?",
+                "Viewport meta tag",
+                "What is responsive HTML? in detail",
+                "What is responsive HTML? with example",
+                "detailed What is responsive HTML?"
+            ],
+            "responses": [
+                "Responsive Web Design is about creating web pages that look good on all devices. You should always include the viewport meta tag in your <head>."
+            ]
+        },
+        {
+            "tag": "html_forms",
+            "patterns": [
+                "How to create a form?",
+                "Form tag",
+                "Input fields in HTML"
+            ],
+            "responses": [
+                "The HTML <form> element is used to create an HTML form for user input. It can contain <input>, <label>, <select>, <textarea>, <button>, etc."
+            ]
+        },
+        {
+            "tag": "html_input_types",
+            "patterns": [
+                "HTML input types",
+                "Text input",
+                "Checkbox",
+                "Radio button",
+                "Password field"
+            ],
+            "responses": [
+                "The <input> element is the most used form element. Types include: text, password, radio, checkbox, submit, button, etc."
+            ]
+        },
+        {
+            "tag": "html_semantic",
+            "patterns": [
+                "What is semantic HTML?",
+                "Why use semantic tags?",
+                "Examples of semantic elements",
+                "What is semantic HTML? in detail",
+                "What is semantic HTML? with example",
+                "detailed What is semantic HTML?"
+            ],
+            "responses": [
+                "A semantic element clearly describes its meaning to both the browser and the developer. Examples: <form>, <table>, <article> (semantic) vs <div>, <span> (non-semantic)."
+            ]
+        },
+        {
+            "tag": "html_audio_video",
+            "patterns": [
+                "How to play audio in HTML?",
+                "How to play video in HTML?",
+                "Audio and video tags"
+            ],
+            "responses": [
+                "HTML5 defines <audio> and <video> elements to embed media content. Example: <video src='movie.mp4' controls></video>"
+            ]
+        },
+        {
+            "tag": "html_examples",
+            "patterns": [
+                "Give me an example",
+                "Show me an example",
+                "Can you give me an example?",
+                "Example please",
+                "Show example",
+                "Code example",
+                "provide an example"
+            ],
+            "responses": [
+                "Here's a complete HTML example:\n\n<!DOCTYPE html>\n<html>\n<head>\n  <title>My Page</title>\n</head>\n<body>\n  <h1>Welcome!</h1>\n  <p>This is a paragraph.</p>\n  <a href='https://example.com'>Click here</a>\n</body>\n</html>"
+            ]
+        },
+        {
+            "tag": "request_more_detail",
+            "patterns": [
+                "explain in detail",
+                "more detail",
+                "give me more detail",
+                "explain more",
+                "tell me more",
+                "can you elaborate",
+                "elaborate on that",
+                "more information",
+                "in depth explanation"
+            ],
+            "responses": [
+                "I'll provide more details. Could you specify which aspect you'd like me to explain further? For example, you can ask about specific attributes, usage examples, or best practices."
+            ]
+        }
+    ]
+}

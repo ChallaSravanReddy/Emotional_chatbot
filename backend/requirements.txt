@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+pydantic
+scikit-learn
+numpy
+spacy
+pandas
+beautifulsoup4
+lxml
